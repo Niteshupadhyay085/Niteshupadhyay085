@@ -1,28 +1,115 @@
-Hi, I’m Nitesh Ratna Upadhyay
+# Hi, I'm Nitesh Ratna Upadhyay 👋
 
-👨‍💻 I’m a passionate and skilled Full Stack Developer with a solid foundation in both frontend and backend technologies
+### Cloud Support Engineer | AWS Cloud Practitioner | IT Support Engineer | Full Stack Developer
 
-📍 Based in Noida, Sector-62
+🚀 Passionate about Cloud Computing, AWS, IT Infrastructure, and Application Development.
 
-🔍 Actively seeking opportunities as a Frontend or Backend Developer to contribute to innovative and scalable projects
+📍 **Location:** Noida, India
 
-🎓 Completed Full Stack Developer training at QSpiders, Noida, with hands-on experience in React.js, Node.js, and Spring Boot
+🔍 **Career Goal:** Actively seeking opportunities as a **Cloud Support Engineer / Cloud Operations Engineer**, where I can apply my technical support experience and AWS cloud knowledge to solve real-world infrastructure and cloud challenges.
 
-💼 Currently working as a Support Engineer at CMS IT Services Pvt. Ltd., gaining expertise in IT operations, incident management, and client support systems
+### 👨‍💻 About Me
 
-🌐 View my portfolio: niteshupadhyay085.github.io/Nitesh_website
+- 💼 Currently working as a **Support Engineer at CMS IT Services Pvt. Ltd.**
+- ☁️ Completed **AWS Certified Cloud Practitioner-level learning** and actively building practical AWS cloud projects.
+- 🛠️ Hands-on experience with AWS services through infrastructure, storage, backup, and disaster recovery projects.
+- 🎓 Completed Full Stack Developer training at **QSpiders, Noida**.
+- 💻 Experienced with Java, JavaScript, React.js, Node.js, Spring Boot, and database technologies.
+- 📊 Familiar with Incident Management, Service Requests, Change Management, SLA monitoring, and IT operations.
+- 📚 Continuously learning AWS, Linux, Networking, and Cloud Infrastructure.
 
-🚀 Built and deployed several full-stack projects including responsive websites, dashboards, and RESTful APIs (details in portfolio)
+### ☁️ AWS & Cloud Skills
 
-🛠️ Technical Skills: Java, JavaScript, React.js, Node.js, HTML, CSS, SQL, MongoDB, Spring Boot, Git, and REST APIs
+- AWS IAM
+- Amazon EC2
+- Amazon VPC
+- Amazon S3
+- S3 Versioning
+- S3 Lifecycle Management
+- S3 Cross-Region Replication (CRR)
+- AWS Backup
+- Load Balancing & Auto Scaling (learning and hands-on practice)
+- Cloud Storage, Backup & Disaster Recovery
+- AWS Cost Management fundamentals
 
-💡 Fast learner, team player, and always eager to explore new tools and frameworks to solve real-world problems
+### 🛠️ Technical Skills
 
-📧 For job-related opportunities, feel free to contact me at niteshupadhayay927@gmail.com
+**Programming Languages**
 
-🎮 Hobbies: Gaming, reading tech books, and staying updated with latest tech trends
+- Java
+- JavaScript
+- SQL
 
-<!---
-Niteshupadhyay085/Niteshupadhyay085 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Frontend Development**
+
+- HTML5
+- CSS3
+- React.js
+
+**Backend Development**
+
+- Node.js
+- Express.js
+- Spring Boot
+- REST APIs
+
+**Databases**
+
+- MySQL
+- MongoDB
+
+**Cloud & Infrastructure**
+
+- Amazon Web Services (AWS)
+- IAM, EC2, VPC, S3
+- Backup & Disaster Recovery
+- Linux Fundamentals (learning)
+- Networking Fundamentals (learning)
+
+**IT Operations & Support**
+
+- Incident Management
+- Service Request Management
+- Change Management
+- SLA Monitoring & Escalation
+- Infrastructure Monitoring
+- Troubleshooting & Technical Support
+- HPSM
+
+**Tools**
+
+- Git & GitHub
+- VS Code
+- Postman
+- Microsoft Office
+
+### 🚀 AWS Hands-on Projects
+
+1. **AWS Resilient & Scalable Web Application**
+
+   - Hands-on implementation of AWS networking and scalable infrastructure concepts.
+   - [View Project](https://github.com/Niteshupadhyay085/AWS-Resilient-Scalable-Web-Application)
+
+2. **AWS Secure Storage, Backup & Disaster Recovery**
+
+   - Implemented S3 storage security, versioning, lifecycle management, and Cross-Region Replication.
+   - Practiced backup, recovery, and data protection concepts.
+   - [View Project](https://github.com/Niteshupadhyay085/AWS-Secure-Storage-Backup-Disaster-Recovery)
+
+### 🌐 Portfolio & Profiles
+
+- 🌐 **Portfolio:** [Visit My Portfolio](https://niteshupadhyay085.github.io/Nitesh_website)
+- 💻 **GitHub:** [Niteshupadhyay085](https://github.com/Niteshupadhyay085)
+- 💼 **LinkedIn:** [Connect with Me](https://linkedin.com/in/nitesh-upadhyay08/)
+
+### 📧 Contact Me
+
+- **Email:** [niteshupadhayay927@gmail.com](mailto\:niteshupadhayay927@gmail.com)
+
+### 💡 Interests
+
+Cloud Computing | AWS | Cloud Security | IT Infrastructure | DevOps | Full Stack Development
+
+---
+
+⭐ *Always learning, building, and exploring new technologies to grow in the cloud computing domain.*
